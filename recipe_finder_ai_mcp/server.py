@@ -3,7 +3,7 @@
 Recipe Finder AI MCP — MEOK AI Labs. Recipe search, ingredient substitution, meal planning, nutrition estimation."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 from datetime import datetime, timezone
